@@ -1,0 +1,11 @@
+Variant B — Task 4
+Disk space:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop9       12M  156K   11M   2% /home/axyaax/OS-Task12-FileSystems/Variant_B/mounted_disk
+
+Inode usage:
+Filesystem     Inodes IUsed IFree IUse% Mounted on
+/dev/loop9        128   128     0  100% /home/axyaax/OS-Task12-FileSystems/Variant_B/mounted_disk
+
+Number of test files:
+115

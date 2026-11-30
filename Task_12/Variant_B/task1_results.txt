@@ -1,0 +1,39 @@
+Variant B — Task 1
+Backup files:
+total 8
+-rw-r----- 1 axyaax axyaax 28 Nov 30 09:03 file1.txt
+-rw-rw-r-- 1 axyaax axyaax 26 Nov 30 09:00 file2.txt
+
+Source files after restore:
+total 8
+-rw-r----- 1 axyaax axyaax 28 Nov 30 09:03 file1.txt
+-rw-rw-r-- 1 axyaax axyaax 26 Nov 30 09:00 file2.txt
+
+Backup log:
+sending incremental file list
+.d..t...... ./
+>f+++++++++ file1.txt
+>f+++++++++ file2.txt
+
+sent 229 bytes  received 57 bytes  572.00 bytes/sec
+total size is 38  speedup is 0.13
+sending incremental file list
+
+sent 98 bytes  received 12 bytes  220.00 bytes/sec
+total size is 38  speedup is 0.35
+sending incremental file list
+>f.st...... file1.txt
+
+sent 181 bytes  received 35 bytes  432.00 bytes/sec
+total size is 54  speedup is 0.25
+sending incremental file list
+.f...p..... file1.txt
+
+sent 113 bytes  received 19 bytes  264.00 bytes/sec
+total size is 54  speedup is 0.41
+sending incremental file list
+.d..t...... ./
+>f+++++++++ file2.txt
+
+sent 186 bytes  received 38 bytes  448.00 bytes/sec
+total size is 54  speedup is 0.24

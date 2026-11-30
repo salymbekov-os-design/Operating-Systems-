@@ -1,0 +1,12 @@
+Task 4: Finding Files
+Files larger than 1 MB:
+FindTest/large.txt
+FindTest/medium.txt
+
+Files modified within the last 24 hours:
+FindTest/small.txt
+FindTest/large.txt
+FindTest/medium.txt
+
+Files older than 2 days:
+FindTest/old.txt

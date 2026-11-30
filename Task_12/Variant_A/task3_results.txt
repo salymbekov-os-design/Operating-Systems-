@@ -1,0 +1,11 @@
+Task 3: File Permissions
+File permissions:
+-rw-r----- 1 axyaax axyaax 25 Nov 30 08:51 protected.txt
+Test file permissions:
+-rw-r----- 1 axyaax task12group 25 Nov 30 08:54 /tmp/task12_permissions/protected.txt
+Second user groups:
+uid=1001(testuser12) gid=1001(testuser12) groups=1001(testuser12),1002(task12group)
+Read test:
+This is a protected file
+Write test:
+sh: 1: cannot create /tmp/task12_permissions/protected.txt: Permission denied

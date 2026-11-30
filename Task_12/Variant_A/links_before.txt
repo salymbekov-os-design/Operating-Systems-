@@ -1,0 +1,3 @@
+526954 -rw-rw-r-- 2 axyaax axyaax 32 Nov 30 08:50 hardlink.txt
+526954 -rw-rw-r-- 2 axyaax axyaax 32 Nov 30 08:50 original.txt
+526956 lrwxrwxrwx 1 axyaax axyaax 12 Nov 30 08:50 symlink.txt -> original.txt

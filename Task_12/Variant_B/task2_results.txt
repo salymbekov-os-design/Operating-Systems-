@@ -1,0 +1,25 @@
+Variant B - Task 2
+Duplicate files after deduplication:
+total 16
+795176 -rw-rw-r-- 3 axyaax axyaax 24 Nov 30 09:05 file1.txt
+795176 -rw-rw-r-- 3 axyaax axyaax 24 Nov 30 09:05 file2.txt
+795176 -rw-rw-r-- 3 axyaax axyaax 24 Nov 30 09:05 file3.txt
+795179 -rw-rw-r-- 1 axyaax axyaax 25 Nov 30 09:05 file4.txt
+
+Inode and hard-link counts:
+duplicates/file1.txt | inode: 795176 | links: 3
+duplicates/file2.txt | inode: 795176 | links: 3
+duplicates/file3.txt | inode: 795176 | links: 3
+duplicates/file4.txt | inode: 795179 | links: 1
+
+Second execution (should not create new links):
+
+Duplicate group: a58c41d2288d...
+Original: duplicates/file1.txt
+Already linked: duplicates/file2.txt
+Already linked: duplicates/file3.txt
+
+==========================
+Deduplication completed!
+Total logical bytes saved: 0
+==========================

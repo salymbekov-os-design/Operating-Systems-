@@ -1,0 +1,12 @@
+Documents/:
+total 8
+525763 -rw-rw-r-- 1 axyaax axyaax 12 Nov 30 08:49 file1.txt
+525765 -rw-rw-r-- 1 axyaax axyaax 26 Nov 30 08:49 file2.txt
+
+Images/:
+total 4
+525773 -rw-rw-r-- 1 axyaax axyaax 25 Nov 30 08:49 image1.txt
+
+Videos/:
+total 0
+795159 -rw-rw-r-- 1 axyaax axyaax 0 Nov 30 08:49 video1.txt

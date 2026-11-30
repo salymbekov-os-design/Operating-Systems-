@@ -1,0 +1,55 @@
+=== JOURNALING COMPARISON ===
+
+Image: journal.img
+Filesystem features:
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum
+Checking filesystem before corruption:
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+journal.img: 12/8192 files (8.3% non-contiguous), 1581/8192 blocks
+Creating a disposable copy...
+Simulating interrupted metadata write...
+Checking filesystem after modification:
+ext2fs_open2: Superblock checksum does not match superblock
+fsck.ext4: Superblock invalid, trying backup blocks...
+
+The superblock could not be read or does not describe a valid ext2/ext3/ext4
+filesystem.  If the device is valid and it really contains an ext2/ext3/ext4
+filesystem (and not swap or ufs or something else), then the superblock
+is corrupt, and you might try running e2fsck with an alternate superblock:
+    e2fsck -b 8193 <device>
+ or
+    e2fsck -b 32768 <device>
+
+--------------------------------
+
+Image: nojournal.img
+Filesystem features:
+Filesystem features:      ext_attr resize_inode dir_index filetype extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum
+Checking filesystem before corruption:
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+nojournal.img: 11/8192 files (0.0% non-contiguous), 525/8192 blocks
+Creating a disposable copy...
+Simulating interrupted metadata write...
+Checking filesystem after modification:
+ext2fs_open2: Superblock checksum does not match superblock
+fsck.ext4: Superblock invalid, trying backup blocks...
+
+The superblock could not be read or does not describe a valid ext2/ext3/ext4
+filesystem.  If the device is valid and it really contains an ext2/ext3/ext4
+filesystem (and not swap or ufs or something else), then the superblock
+is corrupt, and you might try running e2fsck with an alternate superblock:
+    e2fsck -b 8193 <device>
+ or
+    e2fsck -b 32768 <device>
+
+--------------------------------
+
+Comparison finished.

@@ -1,0 +1,87 @@
+=== SUPERBLOCK ===
+Filesystem volume name:   <none>
+Last mounted on:          /home/axyaax/OS-Task12-FileSystems/Variant_C/ext4_mount
+Filesystem UUID:          29f292b0-35a7-4a0c-8c1f-b128fb29a199
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum
+Filesystem flags:         unsigned_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              8192
+Block count:              8192
+Reserved block count:     409
+Overhead clusters:        1543
+Free blocks:              6610
+Free inodes:              8179
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Group descriptor size:    64
+Reserved GDT blocks:      3
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         8192
+Inode blocks per group:   512
+Flex block group size:    16
+Filesystem created:       Mon Nov 30 11:54:54 2026
+Last mount time:          Mon Nov 30 11:55:11 2026
+Last write time:          Mon Nov 30 11:56:51 2026
+Mount count:              1
+Maximum mount count:      -1
+Last checked:             Mon Nov 30 11:54:54 2026
+Check interval:           0 (<none>)
+Lifetime writes:          289 kB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:               256
+Required extra isize:     32
+Desired extra isize:      32
+Journal inode:            8
+Default directory hash:   half_md4
+Directory Hash Seed:      76ac4ce4-42bb-41a6-bc82-206702625bbe
+Journal backup:           inode blocks
+Checksum type:            crc32c
+Checksum:                 0xc2b8766c
+Checksum seed:            0x0db6d318
+Orphan file inode:        12
+Journal features:         journal_64bit journal_checksum_v3
+Total journal size:       4096k
+Total journal blocks:     1024
+Max transaction length:   1024
+Fast commit length:       0
+Journal sequence:         0x00000007
+Journal start:            0
+Journal checksum type:    crc32c
+Journal checksum:         0x3fec6077
+
+=== BLOCK GROUPS ===
+Group 0: (Blocks 0-8191) csum 0x094d [ITABLE_ZEROED]
+  Primary superblock at 0, Group descriptors at 1-1
+  Reserved GDT blocks at 2-4
+  Block bitmap at 5 (+5), csum 0x36f7069a
+  Inode bitmap at 21 (+21), csum 0xe78ad7ab
+  Inode table at 37-548 (+37)
+  6610 free blocks, 8179 free inodes, 2 directories, 8179 unused inodes
+  Free blocks: 1582-8191
+  Free inodes: 14-8192
+=== INODE ===
+Inode: 13   Type: regular    Mode:  0644   Flags: 0x80000
+Generation: 486725352    Version: 0x00000000:00000001
+User:     0   Group:     0   Project:     0   Size: 35
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6b0d646f:75b915b8 -- Mon Nov 30 11:56:31 2026
+ atime: 0x6b0d6478:79e2d298 -- Mon Nov 30 11:56:40 2026
+ mtime: 0x6b0d646f:75b915b8 -- Mon Nov 30 11:56:31 2026
+crtime: 0x6b0d646f:75b915b8 -- Mon Nov 30 11:56:31 2026
+Size of extra inode fields: 32
+Inode checksum: 0x8cd14e87
+EXTENTS:
+(0):1581
+=== DATA BLOCKS ===
+1581 

@@ -1,0 +1,65 @@
+
+==================================================
+DISK ALLOCATION COMPARISON
+==================================================
+
+CONTIGUOUS: Allocating A (4 blocks)
+Allocated blocks: [10, 11, 12, 13]
+Random access: 1 block-address calculation
+
+Disk blocks:
+[00:FREE ] [01:FREE ] [02:  X  ] [03:FREE ] 
+[04:FREE ] [05:  X  ] [06:FREE ] [07:FREE ] 
+[08:FREE ] [09:  X  ] [10:  A  ] [11:  A  ] 
+[12:  A  ] [13:  A  ] [14:FREE ] [15:FREE ] 
+
+Free regions: 4
+--------------------------------------------------
+
+LINKED: Allocating A (4 blocks)
+Allocated blocks: [0, 3, 6, 8]
+Pointers: {0: 3, 3: 6, 6: 8, 8: None}
+Random access: follow pointers one by one
+
+Disk blocks:
+[00:  A  ] [01:FREE ] [02:  X  ] [03:  A  ] 
+[04:FREE ] [05:  X  ] [06:  A  ] [07:FREE ] 
+[08:  A  ] [09:  X  ] [10:FREE ] [11:FREE ] 
+[12:FREE ] [13:FREE ] [14:FREE ] [15:FREE ] 
+
+Free regions: 4
+--------------------------------------------------
+
+INDEXED: Allocating A (4 data blocks)
+Index block: 0
+Data blocks: [1, 3, 4, 6]
+Random access: use index to find a block
+
+Disk blocks:
+[00:A-IDX] [01:  A  ] [02:  X  ] [03:  A  ] 
+[04:  A  ] [05:  X  ] [06:  A  ] [07:FREE ] 
+[08:FREE ] [09:  X  ] [10:FREE ] [11:FREE ] 
+[12:FREE ] [13:FREE ] [14:FREE ] [15:FREE ] 
+
+Free regions: 2
+--------------------------------------------------
+
+==================================================
+FRAGMENTATION DEMONSTRATION
+==================================================
+
+Disk blocks:
+[00:  X  ] [01:FREE ] [02:  X  ] [03:FREE ] 
+[04:  X  ] [05:FREE ] [06:  X  ] [07:FREE ] 
+[08:  X  ] [09:FREE ] [10:FREE ] [11:FREE ] 
+
+Free blocks: 7
+Separate free regions: 5
+
+CONTIGUOUS: Allocating A (4 blocks)
+Allocation failed: no large enough continuous space.
+
+There are 7 free blocks,
+but no 4 consecutive free blocks.
+Contiguous allocation fails because
+the free space is fragmented.
